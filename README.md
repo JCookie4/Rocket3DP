@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="#the-real-thing">Photos</a> ·
-  <a href="#the-rocket">Rocket</a> ·
+  <a href="#rocket-v4">Rocket v4</a> ·
+  <a href="#smaller-rocket">Smaller rocket</a> ·
   <a href="#print-it">Print it</a> ·
   <a href="#launch-controller">Controller</a> ·
   <a href="#safety">Safety</a>
@@ -20,7 +21,26 @@
 |:---:|:---:|
 | Rockets on the pad | The controller: ARM, LAUNCH, STOP |
 
-## The rocket
+## Rocket v4
+
+<p align="center"><img src="images/rocket-v4.png" alt="Rocket v4: nose cone, body with fins and guide ring, motor mount" width="520"></p>
+
+> [!WARNING]
+> **Don't fly this on an A8-3 yet. It is probably too heavy.** Estes rates the A8-3 for a maximum liftoff weight of 85 g (3 oz), motor included. These parts would be about 190 g if printed solid in PLA. A normal print weighs less, so weigh yours.
+>
+> **It needs a bigger motor mount to take a bigger motor.** The current mount is for 18 mm motors. A 24 mm mount (C11 / D12 size) is the natural next step, and has to fit inside the 27.6 mm body. Check the new motor's maximum liftoff weight too.
+
+About **28 cm** tall assembled.
+
+| File | Qty | Size (mm) | Orientation in the file |
+|---|:---:|---|---|
+| [rocketv4_body.stl](models/rocketv4_body.stl) | 1 | 120 × 120 × 185 | Coupler end down (use supports) |
+| [rocketv4_nose.stl](models/rocketv4_nose.stl) | 1 | 38 × 38 × 124 | Open end down |
+| [rocketv4_motor_mount.stl](models/rocketv4_motor_mount.stl) | 1 | 27 × 27 × 76 | Upright |
+
+[rocketv4_original.stl](models/rocketv4_original.stl) is the untouched design export. In the print files the guide ring has been moved against the body wall, between two fins. In the original it sits about 26 mm out from the body, so it would print as a loose piece.
+
+## Smaller rocket
 
 <p align="center"><img src="images/turntable.gif" alt="Rocket on the launch pad, rotating" width="640"></p>
 
@@ -119,7 +139,7 @@ This is a hobby project, so follow the [NAR Model Rocket Safety Code](https://na
 - Fit a physical safety key or switch in series with the launch circuit. The ARM button is software and does not replace it.
 - After a misfire, remove the key or disconnect the battery and wait 60 seconds before going near.
 - Stand at least 15 ft (5 m) back for D motors and smaller.
-- Check that your rocket has a launch lug and a recovery system before flying it. The STL files here don't include a lug.
+- Check that your rocket has a recovery system before flying it. Rocket v4 has a guide ring for the launch rod; the smaller rocket has none, so add one before flying it.
 
 ## Repository layout
 
